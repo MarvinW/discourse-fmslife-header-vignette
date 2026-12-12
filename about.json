@@ -1,0 +1,20 @@
+{
+  "name": "FMSLife_Header_Vignette",
+  "component": true,
+  "about_url": null,
+  "license_url": null,
+  "assets": {
+    "tile_achat": "assets/tile_achat.jpg",
+    "tile_fm27": "assets/tile_fm27.jpg",
+    "tile_world_tour": "assets/tile_world_tour.jpg",
+    "tile_telechargements": "assets/tile_telechargements.jpg",
+    "tile_articles": "assets/tile_articles.jpg",
+    "tile_guides": "assets/tile_guides.jpg",
+    "tile_legendaires": "assets/tile_legendaires.jpg",
+    "tile_encours": "assets/tile_encours.jpg",
+    "tile_tactiques": "assets/tile_tactiques.jpg",
+    "tile_retranscription": "assets/tile_retranscription.jpg"
+  },
+  "color_schemes": {},
+  "modifiers": {}
+}

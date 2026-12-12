@@ -1,0 +1,29 @@
+// Bandeau de tuiles sous le header (desktop).
+// Les images sont des assets du composant (200×200 JPEG, affichées en 100×100 pour les écrans Retina).
+// Pour changer une tuile : remplacer le fichier dans « Uploads » en gardant le même nom de variable.
+
+.HeaderFMSLife {
+  margin-top: -8px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.HeaderFMSLife__tile {
+  display: inline-block;
+  width: 100px;
+  height: 100px;
+  vertical-align: middle;
+  background-size: cover;
+  background-position: center;
+}
+
+.HeaderFMSLife__tile--achat { background-image: url($tile_achat); }
+.HeaderFMSLife__tile--fm27 { background-image: url($tile_fm27); }
+.HeaderFMSLife__tile--world_tour { background-image: url($tile_world_tour); }
+.HeaderFMSLife__tile--telechargements { background-image: url($tile_telechargements); }
+.HeaderFMSLife__tile--articles { background-image: url($tile_articles); }
+.HeaderFMSLife__tile--guides { background-image: url($tile_guides); }
+.HeaderFMSLife__tile--legendaires { background-image: url($tile_legendaires); }
+.HeaderFMSLife__tile--encours { background-image: url($tile_encours); }
+.HeaderFMSLife__tile--tactiques { background-image: url($tile_tactiques); }
+.HeaderFMSLife__tile--retranscription { background-image: url($tile_retranscription); }
